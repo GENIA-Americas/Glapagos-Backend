@@ -70,7 +70,7 @@ def _check_celery() -> dict:
     try:
         from celery import current_app
 
-        inspector = current_app.control.inspect(timeout=2)
+        inspector = current_app.control.inspect(timeout=10)
         stats = inspector.stats() or {}
         workers = len(stats)
         if workers:
