@@ -21,7 +21,7 @@ DEBUG = os.getenv("DJANGO_DEBUG") == "True"
 ENVIRONMENT = os.getenv("ENVIRONMENT", None)
 
 # Base
-SECRET_KEY = "$!*vq%gk*aj^624m)koo#myp5tdlx%hlk%)&1p9tca-10*mas-"
+SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "$!*vq%gk*aj^624m)koo#myp5tdlx%hlk%)&1p9tca-10*mas-")
 ALLOWED_HOSTS = ["*"]
 
 # Databases
